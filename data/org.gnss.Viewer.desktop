@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=GNSS & Data Viewer
+Comment=High-performance viewer for RINEX, EGNOS (.ems), CSV, and HDF5 datasets
+Exec=gnss-viewer %F
+Icon=org.gnss.Viewer
+Terminal=false
+Type=Application
+Categories=Science;Engineering;Utility;GTK;
+StartupNotify=true
+StartupWMClass=org.gnss.Viewer

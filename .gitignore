@@ -1,0 +1,25 @@
+# Build directories
+build/
+build-linux/
+builddir/
+*.o
+*.a
+*.so
+*.exe
+
+# Generated large test datasets
+testdata/
+*.rnx
+*.obs
+*.nav
+*.ems
+*.h5
+*.hdf5
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.cache/
+compile_commands.json

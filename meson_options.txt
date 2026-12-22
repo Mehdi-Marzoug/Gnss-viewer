@@ -1,0 +1,6 @@
+option(
+  'ui',
+  type: 'feature',
+  value: 'auto',
+  description: 'Build the Linux GNOME GTK4 + Libadwaita UI executable',
+)

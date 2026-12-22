@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sharp midnight-slate square backdrop -->
+  <rect x="4" y="4" width="120" height="120" rx="6" fill="#182026" stroke="#455059" stroke-width="2.5"/>
+
+  <!-- Precision cooled steel-slate orbital reticle ring (less yellow hue) -->
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#8c9ba5" stroke-width="2.5"/>
+  <circle cx="64" cy="64" r="36" fill="none" stroke="#458588" stroke-width="1.3" stroke-dasharray="3 5"/>
+
+  <!-- 8 compass / azimuth reticle ticks in muted steel & warm silver -->
+  <g stroke="#b8c4cc" stroke-width="2.5" stroke-linecap="round">
+    <line x1="64" y1="14" x2="64" y2="23"/>
+    <line x1="64" y1="105" x2="64" y2="114"/>
+    <line x1="14" y1="64" x2="23" y2="64"/>
+    <line x1="105" y1="64" x2="114" y2="64"/>
+  </g>
+  <g stroke="#7c8f9c" stroke-width="1.8" opacity="0.8" stroke-linecap="round">
+    <line x1="29" y1="29" x2="34" y2="34"/>
+    <line x1="99" y1="29" x2="94" y2="34"/>
+    <line x1="29" y1="99" x2="34" y2="94"/>
+    <line x1="99" y1="99" x2="94" y2="94"/>
+  </g>
+
+  <!-- Signal waves in crisp slate-teal -->
+  <path d="M 52 78 A 16 16 0 0 0 76 78" fill="none" stroke="#83a598" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 45 86 A 26 26 0 0 0 83 86" fill="none" stroke="#458588" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Centered crisp silver-white GNSS satellite -->
+  <g transform="translate(64 56) rotate(-25)">
+    <rect x="-30" y="-7" width="18" height="14" rx="1.5" fill="#3a6b73" stroke="#dce3e8" stroke-width="2"/>
+    <rect x="12" y="-7" width="18" height="14" rx="1.5" fill="#3a6b73" stroke="#dce3e8" stroke-width="2"/>
+    <line x1="-12" y1="0" x2="-8" y2="0" stroke="#dce3e8" stroke-width="2.5"/>
+    <line x1="8" y1="0" x2="12" y2="0" stroke="#dce3e8" stroke-width="2.5"/>
+    <rect x="-8" y="-8" width="16" height="16" rx="1.5" fill="#dce3e8" stroke="#182026" stroke-width="1.5"/>
+    <!-- Subtle muted bronze-rust core dot (minimal yellow) -->
+    <circle cx="0" cy="0" r="3" fill="#a86442"/>
+  </g>
+</svg>
